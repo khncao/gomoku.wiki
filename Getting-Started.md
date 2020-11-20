@@ -1,7 +1,8 @@
-Getting Started
-Requirements
+## Getting Started  
+
+### Requirements
 - Unity 2019.4(LTS)
-Setup
+### Setup  
 - Open project folder root in Unity
-Usage
+### Usage  
 - Open gomoku scene and press play to test in editor
